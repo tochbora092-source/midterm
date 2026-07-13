@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - ShopHub</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <h1>ShopHub</h1>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="category.html">Category</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html" class="active btn-login">Login</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Login Section -->
+    <section class="login-page">
+      <div class="login-container">
+        <div class="login-box">
+          <h2>Welcome Back!</h2>
+          <p>Sign in to your ShopHub account</p>
+
+          <form id="loginForm">
+            <div class="form-group">
+              <label for="username">Username or Email</label>
+              <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter your username or email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
+
+            <div class="form-group checkbox">
+              <input type="checkbox" id="remember" name="remember" />
+              <label for="remember">Remember me</label>
+            </div>
+
+            <button type="submit" class="btn-primary full-width">
+              Sign In
+            </button>
+            <div id="loginMessage" class="form-message"></div>
+          </form>
+
+          <div class="login-footer">
+            <a href="#" class="forgot-password">Forgot your password?</a>
+            <p>
+              Don't have an account?
+              <a href="#" class="create-account">Create one now</a>
+            </p>
+          </div>
+
+          <div class="divider">Or sign in with</div>
+
+          <div class="social-login">
+            <button class="social-btn facebook">Facebook</button>
+            <button class="social-btn google">Google</button>
+          </div>
+        </div>
+
+        <div class="login-image">
+          <img
+            src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=400&h=500&fit=crop"
+            alt="Shopping"
+          />
+          <h3>Shop with Confidence</h3>
+          <p>Secure and easy login to access your account</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 ShopHub. All Rights Reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Shipping Info</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
